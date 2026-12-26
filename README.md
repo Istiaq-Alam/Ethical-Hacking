@@ -1,4 +1,4 @@
-# Cyber Security & [Ethical-Hacking-Hub](https://spydercehub.vercel.app/)
+# Cyber Security & [Ethical-Hacking-Hub](https://spyderch.istiaq-alam.me/)
 ## **Step-by-Step Guide to Learn Cyber Security and Ethical Hacking with Kali Linux**
     
 1. Foundation: Understanding the Basics :
